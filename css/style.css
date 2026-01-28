@@ -1,0 +1,82 @@
+body {
+    width: auto;
+    height: auto;
+}
+
+.middle {
+    float: left;
+    margin-right: 42px;
+}
+
+.card-holder {
+    width: 90%;
+    margin: 50px;
+    height: auto;
+}
+
+.footer {
+    height: 200px;
+    margin-top: 50px;
+    padding-top: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: darkgreen;
+    width: 100%;
+}
+
+.header {
+    height: 200px;
+    width: auto;
+    padding-top: 50px;
+    padding-left: 20px;
+    background-image: url(../bilder/Flygplan.jpg);
+}
+
+.right {
+    text-align: right;
+}
+
+.center {
+    text-align: center;
+}
+
+.left {
+    text-align: left;
+}
+
+table {
+    width: 100%;
+
+}
+.Omoss {
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.kontakt {
+    margin-top: 100px;
+}
+.kontaktlistaBild {
+    width: 40%;
+    height: 400px;
+    float: right;
+}
+.papper {
+    margin-left: 113.2px;
+    margin-top: 50px;
+    height: 200px;
+    width: 200px;
+}
+.container {
+    width: 100%;
+    height: auto;
+}
+.footerIndex {
+    height: 200px;
+    padding-top: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: darkgreen;
+    width: 100%;
+}
